@@ -12,6 +12,14 @@ def group_anagrams(strs):
         if alphabets in map:
             map[alphabets].append(word)
         else:
+
+
+
+
+
+
+
+
             map[alphabets] = [word]
     return map
 print(group_anagrams(INPUT))
