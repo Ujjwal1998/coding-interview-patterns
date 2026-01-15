@@ -30,3 +30,6 @@ nds.insert(3)
 print(nds.find_median())
 nds.insert(4)
 print(nds.find_median())
+
+# TC: Insert takes O(log N), N being the size of the datastream
+#   :   Find take O(1)
